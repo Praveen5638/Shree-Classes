@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Inter', sans-serif;
+
+  --color-brand-blue-deep: #0A2540;
+  --color-brand-blue-light: #1A3A5C;
+  --color-brand-gold: #C9A03D;
+  --color-brand-gold-dark: #B28B2E;
+  --color-brand-bg-light: #F9FAFE;
+  --color-brand-text-muted: #4A5568;
+  --color-brand-border-light: #E2E8F0;
+
+  --shadow-premium: 0 25px 35px -12px rgba(0, 0, 0, 0.08);
+}
+
+/* Global resets & typography */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+  background-color: #ffffff;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #ffffff;
+  color: #1A2C3E;
+  overflow-x: hidden;
+  margin: 0;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom premium styles */
+.section-subhead {
+  font-size: 1.125rem;
+  color: var(--color-brand-text-muted);
+  max-width: 650px;
+  margin-bottom: 3rem;
+  border-left: 3px solid var(--color-brand-gold);
+  padding-left: 1rem;
+}
+
+/* Custom scrollbar matching premium light theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-gold);
+}
+
+/* Hide scrollbar for slider elements */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
